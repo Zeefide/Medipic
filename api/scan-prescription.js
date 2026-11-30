@@ -21,8 +21,8 @@ function getErrorStatus(err) {
 
 async function generatePrescriptionJson(ai, mimeType, imageBase64, prompt) {
   const attempts = [
-    { model: 'gemini-2.5-flash', thinkingLevel: ThinkingLevel.LOW },
-    { model: 'gemini-2.0-flash-lite' },
+    { model: 'gemini-3.8-flash', thinkingLevel: ThinkingLevel.LOW },
+    { model: 'gemini-2.5-flash-lite' },
   ];
 
   let lastErr = null;
