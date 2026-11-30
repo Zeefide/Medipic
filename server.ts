@@ -72,7 +72,7 @@ async function generatePrescriptionJson(
 ): Promise<{ text: string; modelUsed: string }> {
   const attempts: Array<{ model: string; thinkingLevel?: ThinkingLevel }> = [
     { model: 'gemini-3.8-flash', thinkingLevel: ThinkingLevel.LOW },
-    { model: 'gemini-2.5-flash-lite' },
+    { model: 'gemini-3.5-flash-lite' },
   ];
 
   let lastErr: unknown = null;
