@@ -1,0 +1,6 @@
+{
+  "name": "Rx & Medicine Receipt Scanner",
+  "description": "Automatic cursive prescription reader, wait-until-taken medication timers, and searchable medicine library.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
